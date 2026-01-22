@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+}
+
+header, footer {
+    background: #003366;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+}
+
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    position: relative;
+}
+
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+
+.card-body {
+    padding: 15px;
+}
+
+.card h3 {
+    margin: 5px 0;
+}
+
+.airline {
+    color: #666;
+    font-size: 14px;
+}
+
+
+.duration {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+
+.badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+.badge.domestic {
+    background: #28a745;
+}
+
+.badge.international {
+    background: #0077cc;
+}
